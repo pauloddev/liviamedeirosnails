@@ -41,15 +41,15 @@
   </section>
 
   <section id="agendar"><header class="sh"><small>Atendimento</small><h2>Agendamento</h2></header>
-    <p class="text">Preencha os dados e envie pelo WhatsApp.</p>
+    <p class="text">Preencha o que quiser e envie pelo WhatsApp.</p>
     <form id="f" class="form">
-    <label>Nome completo<input name="nome" autocomplete="name" required></label>
-    <label>Telefone<input name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="(83) 90000-0000" required></label>
-    <label>E-mail<input name="email" type="email" autocomplete="email" required></label>
-    <label>Serviço<select name="servico" required><option value="" disabled selected>Escolha o serviço</option><option value="Unha natural">Unha natural</option><option value="Alongamento de unhas">Alongamento de unhas</option><option value="Unhas extremas">Unhas extremas</option><option value="Manutenção">Manutenção</option><option value="Outro">Outro</option></select></label>
-    <label>Data<input name="data" type="date" required></label>
+    <label>Nome completo<input name="nome" autocomplete="name"></label>
+    <label>Telefone<input name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="(83) 90000-0000"></label>
+    <label>E-mail<input name="email" type="email" autocomplete="email"></label>
+    <label>Serviço<select name="servico"><option value="" selected>Escolha o serviço</option><option value="Unha natural">Unha natural</option><option value="Alongamento de unhas">Alongamento de unhas</option><option value="Unhas extremas">Unhas extremas</option><option value="Manutenção">Manutenção</option><option value="Outro">Outro</option></select></label>
+    <label>Data<input name="data" type="date"></label>
     <fieldset><legend>Turno</legend><div class="turnos">
-      <label><input type="radio" name="turno" value="Manhã" required><span>Manhã</span></label>
+      <label><input type="radio" name="turno" value="Manhã"><span>Manhã</span></label>
       <label><input type="radio" name="turno" value="Tarde"><span>Tarde</span></label>
     </div></fieldset>
     <button class="btn solid" type="submit"><span>Enviar agendamento</span></button>

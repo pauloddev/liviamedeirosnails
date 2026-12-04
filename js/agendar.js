@@ -11,12 +11,8 @@ f.addEventListener('submit', e => {
   const d = Object.fromEntries(new FormData(f));
   const msg = `Olá, vim pela sua LinkPage, e gostaria de um agendamento!
 
-*Nome:* ${d.nome.trim()}
-*Telefone:* ${d.tel.trim()}
-*E-mail:* ${d.email.trim()}
-*Serviço:* ${d.servico}
-*Data:* ${d.data.split('-').reverse().join('/')}
-*Turno:* ${d.turno}`;
+${[['Nome', d.nome], ['Telefone', d.tel], ['E-mail', d.email], ['Serviço', d.servico], ['Data', d.data && d.data.split('-').reverse().join('/')], ['Turno', d.turno]]
+  .filter(([, v]) => v && v.trim()).map(([k, v]) => `*${k}:* ${v.trim()}`).join('\n')}`;
   abrir.href = `https://wa.me/${WHATSAPP}?text=${encodeURIComponent(msg)}`;
   abrir.hidden = false;   // reserva caso o navegador bloqueie a abertura automática
   window.open(abrir.href, '_blank', 'noopener');
